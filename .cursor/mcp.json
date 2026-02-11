@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "poker": {
+      "command": "node",
+      "args": ["/Users/alanyang/Desktop/mcp-poker/dist/index.js"]
+    }
+  }
+}
